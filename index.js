@@ -31,7 +31,6 @@ function showResults(name, age) {
     quotesList.appendChild(quoteDiv);
   }
   document.getElementById("results").style.display = "block";
-  document.getElementById("results").scrollIntoView({ behavior: "smooth" });
 }
 document.getElementById("submitBtn").addEventListener("click", function () {
   let name = document.getElementById("nameInput").value.trim();
@@ -57,15 +56,6 @@ document.getElementById("submitBtn").addEventListener("click", function () {
   showResults(name, age);
 });
 
-document.getElementById("resetBtn").addEventListener("click", function () {
-  localStorage.removeItem("userName");
-  localStorage.removeItem("userAge");
 
-  document.getElementById("nameInput").value = "";
-  document.getElementById("ageInput").value  = "";
-  document.getElementById("errorMsg").textContent = "";
-  document.getElementById("results").style.display = "none";
-
-});
 
 
